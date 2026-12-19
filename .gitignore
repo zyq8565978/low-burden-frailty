@@ -1,0 +1,24 @@
+# Only reviewed Python sources and repository documentation are tracked.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements-test.txt
+!/verify.py
+!/tests/test_methods.py
+!/methods/**/*.py
+!/runtime/**/*.py
+!/figures/**/*.py
+**/.venv*/
+**/__pycache__/
+**/synthetic_*/
+**/private/
+**/data/
+**/outputs/
+**/cache/
+**/secrets/
+**/.env*
+**/local_settings.py
+**/private_cache.py
+**/credentials.py

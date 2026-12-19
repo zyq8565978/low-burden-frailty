@@ -1,0 +1,6 @@
+# Keep byte hashes of the original, cross-checked Python files stable on checkout.
+*.py -text diff=python
+*.md text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
